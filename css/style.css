@@ -319,3 +319,13 @@ html[lang="ar"] .contact__label { letter-spacing: 0; text-transform: none; }
 .section__head { margin-block-end: var(--space-6); }
 #about { padding-block: 1.5rem 1.5rem; }
 #about + .section { padding-block-start: var(--section-y); }
+
+/* circular WhatsApp button in the navbar */
+.wa-btn {
+  display: grid; place-items: center; width: 2.5rem; height: 2.5rem; flex: 0 0 auto;
+  border-radius: 50%; background: #25d366; color: #fff; border: 1px solid var(--ink);
+  box-shadow: var(--shadow-key); transition: transform var(--t-fast), background-color var(--t-fast);
+}
+.wa-btn:hover { transform: translateY(-2px) scale(1.05); background: #1da851; }
+.wa-btn:active { transform: translateY(1px); box-shadow: none; }
+.wa-btn svg { width: 1.45rem; height: 1.45rem; }

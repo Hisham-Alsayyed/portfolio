@@ -146,6 +146,7 @@
     if (c.showPhone && c.phone) row(t('contact.phone'), ltr(link(`tel:${c.phone.replace(/[^+\d]/g, '')}`, null, c.phone), c.phone));
     const loc = L((content.facts || {}).location);
     if (loc) row(t('contact.location'), el('span', null, loc));
+    const wa = $('#navWa'); if (wa && c.phone) wa.href = `https://wa.me/${c.phone.replace(/\D/g, '')}`;
     $('#contactList').replaceChildren(...rows);
   }
 
@@ -281,6 +282,7 @@
     const setOpen = (open) => { menu.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', String(open)); };
     toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
     menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('click', (e) => { if (menu.classList.contains('is-open') && !e.target.closest('#navLinks') && !e.target.closest('#navToggle')) setOpen(false); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('is-open')) { setOpen(false); toggle.focus(); } });
     $('#langSwitch').addEventListener('click', () => I18N.setLang(I18N.lang === 'en' ? 'ar' : 'en'));
   }
