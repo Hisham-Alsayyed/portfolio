@@ -1,0 +1,11 @@
+عدها — طريقة تحديث الموقع:
+
+شغّل اللوحة على جهازك: npm start ثم http://localhost:3000/admin/
+عدّل واضغط Publish changes.
+شغّل ملف publish.bat في مجلد المشروع (نقرتان) — يرفع التعديلات ويتحدث الموقع خلال دقيقة.
+ملاحظات مهمة:
+
+لوحة التحكم لا تعمل على رابط GitHub — تعمل فقط من localhost على جهازك. هذا مقصود.
+نموذج التواصل يعمل على GitHub عبر Web3Forms فوراً لأن المفتاح محفوظ داخل content.json المنشور.
+الصور التي ترفعها من اللوحة (media library) ستُرفع مع النشر تلقائياً لأن publish.bat يضيفها.
+إن ظهر الخطأ "remote origin already exists" عند الخطوة 3، شغّل git remote set-url origin <الرابط> بدلاً من add.

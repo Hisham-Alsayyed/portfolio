@@ -497,13 +497,13 @@
         "Local SEO"
       ],
       "cover": {
-        "url": "assets/projects/garage-door-max.webp",
+        "url": "assets/uploads/2db7ebc317a5c75a.webp",
         "alt": {
           "en": "Homepage of the Garage Door Max website with emergency call buttons and a same-day repair headline",
           "ar": "الصفحة الرئيسية لموقع Garage Door Max مع أزرار اتصال الطوارئ وعنوان إصلاح في اليوم نفسه"
         },
-        "w": 1349,
-        "h": 612
+        "w": 1254,
+        "h": 1254
       },
       "gallery": [],
       "live": "https://garagedoormax.net",
@@ -555,13 +555,13 @@
         "Playwright"
       ],
       "cover": {
-        "url": "assets/projects/superior-tech.webp",
+        "url": "assets/uploads/94c66023eb39e9d4.svg",
         "alt": {
           "en": "Superior TECH homepage: same-day phone repair with call and book-a-repair buttons",
           "ar": "الصفحة الرئيسية لموقع Superior TECH: إصلاح الهواتف في اليوم نفسه مع زري الاتصال والحجز"
         },
-        "w": 1355,
-        "h": 607
+        "w": 1256,
+        "h": 1252
       },
       "gallery": [],
       "live": "https://superiortechg.com",
