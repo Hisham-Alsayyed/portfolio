@@ -57,7 +57,24 @@ tests/api-smoke.mjs    API / security smoke tests
 
 Tokens (colours, JetBrains Mono, radii, hard "pressed key" shadows, marker underline, motion) are in `css/tokens.css`, taken from the supplied design system and measured on designedtoscale.app: warm paper background, green primary, amber secondary, pastel chips with hard bottom edges. Type sizes are scaled up ×1.3 from the reference for full-width pages and readability. Theme colours can be overridden in the panel (Site settings).
 
-## Deploying
+## Free hosting on GitHub Pages (no card needed)
+
+The public site is static, so it runs on GitHub Pages. The dashboard runs only on your own computer (`npm start`); you publish by pushing to GitHub.
+
+1. Create an empty repository on GitHub (the sitemap/robots files assume `Hisham-Alsayyed/portfolio`; edit `robots.txt` and `sitemap.xml` if you pick another name).
+2. In the repository: Settings > Pages > Source = **GitHub Actions**.
+3. Connect and push once:
+   `git remote add origin https://github.com/Hisham-Alsayyed/portfolio.git` then `git push -u origin main`.
+4. Edit content in the dashboard (`npm start`, then Publish). To go live, double-click **`publish.bat`** (commits and pushes). The site updates in about a minute at `https://hisham-alsayyed.github.io/portfolio/`.
+
+### Contact form delivered straight to your email
+1. Go to https://web3forms.com, enter your email and get the Access Key (free, no card).
+2. In the dashboard > Contact details, paste it into **Web3Forms access key** and publish.
+3. Messages now arrive in your inbox both on GitHub Pages and locally (locally they are also saved in the Messages page). The key is meant to be public, so it is safe in `content.json`.
+
+Only `index.html`, `css`, `js`, `assets` and `data/content.json` are published; `admin/`, `server/` and `.env` never are.
+
+## Deploying (full server, optional)
 
 The server needs persistent storage for **`data/`** and **`assets/uploads/`**.
 

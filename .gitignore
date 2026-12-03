@@ -2,12 +2,11 @@ node_modules/
 .env
 data/backups/
 data/private/
-assets/uploads/*
-!assets/uploads/.gitkeep
 # source material supplied for the build (not part of the site)
 reference/
 design/
 *.pdf
 !assets/cv.pdf
+!assets/uploads/*.pdf
 icon.png
 مشاريعي/

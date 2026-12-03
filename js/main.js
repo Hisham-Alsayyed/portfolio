@@ -62,7 +62,7 @@
   function socialItem(s) {
     const key = String(s.platform || '').toLowerCase();
     const a = link(s.url, null, null, true);
-    a.setAttribute('aria-label', L(s.label) || key);
+    a.dataset.platform = key; a.setAttribute('aria-label', L(s.label) || key);
     a.title = L(s.label) || key;
     if (GLYPH[key] && !PATHS[key]) a.append(el('span', 'glyph', GLYPH[key])); else a.append(socialIcon(key));
     const li = el('li'); li.append(a); return li;
@@ -214,7 +214,7 @@
     if (!all.length) {
       empty.replaceChildren(el('span', null, t('projects.empty')));
       const gh = visible(content.socials).find((s) => String(s.platform).toLowerCase() === 'github' && safeUrl(s.url));
-      if (gh) empty.append(link(gh.url, 'btn btn--primary btn--sm', t('projects.github'), true));
+      if (gh) empty.append(link(gh.url, 'btn btn--code btn--sm', t('projects.github'), true));
     }
   }
 
@@ -227,18 +227,18 @@
     if (L(p.description)) body.append(el('p', 'project__desc', L(p.description)));
     if ((p.tech || []).length) { const tg = el('ul', 'tags'); p.tech.forEach((x) => tg.append(el('li', 'chip', x))); body.append(tg); }
     const act = el('div', 'project__actions');
-    const more = el('button', 'btn btn--sm', t('projects.details')); more.type = 'button';
+    const more = el('button', 'btn btn--details btn--sm', t('projects.details')); more.type = 'button';
     more.addEventListener('click', () => openProject(p, more));
     act.append(more);
-    if (safeUrl(p.live)) act.append(link(p.live, 'btn btn--primary btn--sm', t('projects.live'), true));
-    if (safeUrl(p.github)) act.append(link(p.github, 'btn btn--sm', t('projects.code'), true));
+    if (safeUrl(p.live)) act.append(link(p.live, 'btn btn--live btn--sm', t('projects.live'), true));
+    if (safeUrl(p.github)) act.append(link(p.github, 'btn btn--code btn--sm', t('projects.code'), true));
     body.append(act);
     return card;
   }
 
   function openProject(p, opener) {
     const dlg = $('#projectModal'), body = $('#pmBody');
-    const close = el('button', 'btn btn--sm modal__close', t('projects.close')); close.type = 'button';
+    const close = el('button', 'btn btn--close btn--sm modal__close', t('projects.close')); close.type = 'button';
     const h = el('h3', null, L(p.title)); h.id = 'pmTitle';
     const nodes = [close, h];
     const cover = makeImg(p.cover, 'modal__cover'); if (cover) nodes.push(cover);
@@ -248,8 +248,8 @@
     const imgs = (p.gallery || []).map((g) => makeImg(g)).filter(Boolean);
     if (imgs.length) { const g = el('div', 'gallery'); g.append(...imgs); nodes.push(g); }
     const act = el('div', 'project__actions');
-    if (safeUrl(p.live)) act.append(link(p.live, 'btn btn--primary btn--sm', t('projects.live'), true));
-    if (safeUrl(p.github)) act.append(link(p.github, 'btn btn--sm', t('projects.code'), true));
+    if (safeUrl(p.live)) act.append(link(p.live, 'btn btn--live btn--sm', t('projects.live'), true));
+    if (safeUrl(p.github)) act.append(link(p.github, 'btn btn--code btn--sm', t('projects.code'), true));
     if (act.children.length) nodes.push(act);
     body.replaceChildren(...nodes);
     close.addEventListener('click', () => dlg.close());
@@ -318,10 +318,22 @@
       if (!validate()) return;
       btn.disabled = true; btn.classList.add('is-loading'); btn.firstElementChild.textContent = t('form.sending');
       try {
-        const r = await fetch('api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), t: loadedAt }) });
-        if (r.status === 422) { const d = await r.json(); for (const k of Object.keys(d.errors || {})) setErr(k, t(k === 'email' ? 'form.err.email' : k === 'message' ? 'form.err.short' : 'form.err.required')); throw new Error('validation'); }
-        if (r.status === 429) { status.textContent = t('form.rate'); status.classList.add('is-err'); return; }
-        if (!r.ok) throw new Error('send');
+        const data = Object.fromEntries(new FormData(form)), key = ((content.contact || {}).formKey || '').trim();
+        const toServer = () => fetch('api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...data, t: loadedAt }) });
+        if (key) {
+          /* direct-to-email delivery (Web3Forms); the local server inbox is a best-effort copy */
+          if (data.website) return;
+          const w = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ access_key: key, name: data.name, email: data.email, subject: `[Portfolio] ${data.subject}`, message: data.message, from_name: 'Portfolio contact form', botcheck: '' }) });
+          const wd = await w.json().catch(() => ({}));
+          if (!w.ok || wd.success === false) throw new Error('send');
+          toServer().catch(() => {});
+        } else {
+          const r = await toServer();
+          if (r.status === 422) { const d = await r.json(); for (const k of Object.keys(d.errors || {})) setErr(k, t(k === 'email' ? 'form.err.email' : k === 'message' ? 'form.err.short' : 'form.err.required')); throw new Error('validation'); }
+          if (r.status === 429) { status.textContent = t('form.rate'); status.classList.add('is-err'); return; }
+          if (!r.ok) throw new Error('send');
+        }
         form.reset(); status.textContent = t('form.ok'); status.classList.add('is-ok');
       } catch (err) {
         if (err.message !== 'validation') { status.textContent = t('form.error'); status.classList.add('is-err'); }

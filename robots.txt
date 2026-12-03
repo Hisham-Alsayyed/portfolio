@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /admin
+Sitemap: https://hisham-alsayyed.github.io/portfolio/sitemap.xml

@@ -38,7 +38,8 @@ const section = {
     fields: [
       f('email', 'email', 'Public email', 'البريد الإلكتروني المعروض', { required: true, max: 120 }),
       f('phone', 'text', 'Phone', 'الهاتف', { max: 30 }),
-      f('showPhone', 'bool', 'Show phone on the site', 'إظهار الهاتف في الموقع')
+      f('showPhone', 'bool', 'Show phone on the site', 'إظهار الهاتف في الموقع'),
+      f('formKey', 'text', 'Web3Forms access key (sends form messages straight to your email; safe to be public)', 'مفتاح Web3Forms (يرسل رسائل النموذج مباشرة إلى بريدك؛ آمن حتى لو كان علنياً)', { max: 80 })
     ]
   },
   cv: {

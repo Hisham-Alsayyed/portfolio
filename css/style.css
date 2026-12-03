@@ -279,3 +279,43 @@ html[lang="ar"] .contact__label { letter-spacing: 0; text-transform: none; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ===== colour layer: green is the brand; social icons keep platform colours; red only for close ===== */
+.btn--primary, .btn--live, .btn--send, .btn--contact { background: var(--cta-green); color: var(--ink); box-shadow: var(--shadow-key); }
+.btn--primary:hover, .btn--live:hover, .btn--send:hover, .btn--contact:hover { background: var(--color-primary-200); box-shadow: var(--shadow-key-hover); }
+.btn--contact { background: var(--color-secondary-300); }
+.btn--contact:hover { background: var(--color-secondary-200); }
+.btn--cv, .btn--code, .btn--details, .btn--top { background: var(--surface-raised); color: var(--ink); box-shadow: var(--shadow-key); }
+.btn--cv:hover, .btn--code:hover, .btn--details:hover, .btn--top:hover { background: #fff; box-shadow: var(--shadow-key-hover); }
+.btn--close { background: #fecaca; color: var(--ink); box-shadow: var(--shadow-key); }
+.btn--close:hover { background: #fca5a5; box-shadow: var(--shadow-key-hover); }
+
+/* social platforms in their brand colours */
+.social a { --bc: var(--ink); background: var(--bc); color: #fff; }
+.social a:hover { background: var(--bc); filter: brightness(1.12); transform: translateY(-3px) rotate(-4deg); }
+.social a[data-platform="github"] { --bc: #24292f; }
+.social a[data-platform="linkedin"] { --bc: #0a66c2; }
+.social a[data-platform="email"] { --bc: #ea4335; }
+.social a[data-platform="phone"] { --bc: #16a34a; }
+.social a[data-platform="whatsapp"] { --bc: #25d366; }
+.social a[data-platform="telegram"] { --bc: #229ed9; }
+.social a[data-platform="facebook"] { --bc: #1877f2; }
+.social a[data-platform="instagram"] { --bc: #e1306c; background: linear-gradient(45deg, #f09433, #dc2743 50%, #bc1888); }
+.social a[data-platform="x"], .social a[data-platform="twitter"] { --bc: #000; }
+.social a[data-platform="youtube"] { --bc: #ff0000; }
+.social a[data-platform="website"] { --bc: #0d9488; }
+
+
+/* tighter spacing around the About section */
+.hero { padding-block-end: 1.5rem; }
+#about { padding-block: 1.5rem 2rem; }
+#about .section__head { margin-block-end: var(--space-4); gap: var(--space-2); }
+#about + .section { padding-block-start: 2rem; }
+.about__body { gap: var(--space-4); }
+.about__text { line-height: 1.6; }
+
+/* tighter spacing between all sections */
+:root { --section-y: clamp(2rem, 5vw, 3.5rem); }
+.section__head { margin-block-end: var(--space-6); }
+#about { padding-block: 1.5rem 1.5rem; }
+#about + .section { padding-block-start: var(--section-y); }
