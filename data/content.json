@@ -52,7 +52,8 @@
   "contact": {
     "email": "hishamalsayyed55@gmail.com",
     "phone": "+963 936 472 476",
-    "showPhone": true
+    "showPhone": true,
+    "formKey": "ae87b615-221a-4644-9b1c-86ca96aadbcf"
   },
   "cv": {
     "path": "assets/cv.pdf"
@@ -711,11 +712,11 @@
         "en": "Bytes4Future Program, Bytes4Future Initiative",
         "ar": "برنامج Bytes4Future، مبادرة Bytes4Future"
       },
-      "year": "Mar 2026 – Mid-Jun 2026",
       "text": {
         "en": "Solved programming challenges using algorithms and JavaScript, applying efficient data structures.\nDeveloped soft skills (teamwork, communication, time management) through structured workshops.\nImproved technical and professional English in dedicated sessions.",
         "ar": "حلّ تحديات برمجية باستخدام الخوارزميات وJavaScript وتطبيق هياكل البيانات بكفاءة.\nتطوير المهارات الشخصية (العمل الجماعي والتواصل وإدارة الوقت) عبر ورش منظمة.\nتحسين الإنجليزية التقنية والمهنية في جلسات مخصصة."
-      }
+      },
+      "year": "Mar 2026 – Mid-Jun 2026"
     },
     {
       "id": "exp-2",
@@ -728,11 +729,11 @@
         "en": "Remote / Self-employed",
         "ar": "عن بُعد / عمل حر"
       },
-      "year": "2024 – Present",
       "text": {
         "en": "Developed dynamic, responsive user interfaces with React.js, HTML and CSS.\nUsed AI-assisted tools to speed up coding and bug fixing.",
         "ar": "طوّرت واجهات مستخدم ديناميكية ومتجاوبة باستخدام React.js وHTML وCSS.\nاستخدمت أدوات مدعومة بالذكاء الاصطناعي لتسريع البرمجة وإصلاح الأخطاء."
-      }
+      },
+      "year": "2024 – Present"
     },
     {
       "id": "exp-3",
@@ -745,11 +746,11 @@
         "en": "Syrian Virtual University (SVU)",
         "ar": "الجامعة الافتراضية السورية (SVU)"
       },
-      "year": "2022 – Present",
       "text": {
         "en": "Volunteered to help new students navigate the Learning Management System (Moodle).\nResolved login issues and technical problems on online exam platforms.\nActed as a liaison between students and the technical helpdesk.",
         "ar": "تطوّعت لمساعدة الطلاب الجدد في استخدام نظام إدارة التعلم (Moodle).\nحللت مشكلات تسجيل الدخول والمشكلات التقنية في منصات الامتحانات.\nعملت كحلقة وصل بين الطلاب ومكتب الدعم الفني."
-      }
+      },
+      "year": "2022 – Present"
     }
   ]
 }
