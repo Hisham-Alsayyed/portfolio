@@ -1,0 +1,755 @@
+{
+  "version": 1,
+  "profile": {
+    "name": {
+      "en": "Hisham Emad Al-Sayed Mahmoud",
+      "ar": "هشام عماد السيد محمود"
+    },
+    "title": {
+      "en": "IT Specialist | Web Developer | Technical Support",
+      "ar": "أخصائي تقنية معلومات | مطوّر ويب | دعم تقني"
+    },
+    "lead": {
+      "en": "I build responsive web interfaces with React and JavaScript, and keep systems and users running smoothly.",
+      "ar": "أبني واجهات ويب متجاوبة باستخدام React وJavaScript، وأحافظ على سير الأنظمة والمستخدمين بسلاسة."
+    },
+    "badge": {
+      "en": "Open to opportunities",
+      "ar": "متاح لفرص العمل"
+    },
+    "summary": {
+      "en": "Dedicated and technically skilled Information Technology student and diploma holder with a strong background in software development, system administration, and network support. Proficient in full-stack web technologies (React, C#) and adept at leveraging Artificial Intelligence tools for code optimization and problem-solving. Eager to leverage academic knowledge and practical experience to contribute to a dynamic IT team.",
+      "ar": "طالب تقنية معلومات وحاصل على دبلوم، يتمتع بخلفية قوية في تطوير البرمجيات وإدارة الأنظمة ودعم الشبكات. يجيد تقنيات الويب المتكاملة (React وC#) ويحسن توظيف أدوات الذكاء الاصطناعي لتحسين الشيفرة وحل المشكلات. يتطلع إلى توظيف معرفته الأكاديمية وخبرته العملية للمساهمة في فريق تقني نشط."
+    },
+    "photo": {
+      "url": "assets/profile.webp",
+      "alt": {
+        "en": "Portrait of Hisham Al-Sayed Mahmoud",
+        "ar": "صورة شخصية لهشام السيد محمود"
+      },
+      "w": 833,
+      "h": 995
+    }
+  },
+  "facts": {
+    "location": {
+      "en": "Douma, Rural Damascus, Syria",
+      "ar": "دوما، ريف دمشق، سوريا"
+    },
+    "experience": {
+      "en": "Freelance web developer since 2024",
+      "ar": "مطوّر ويب مستقل منذ 2024"
+    },
+    "education": {
+      "en": "B.Sc. IT student (3rd year), SVU – TIC diploma",
+      "ar": "طالب بكالوريوس تقنية المعلومات (السنة الثالثة) في الجامعة الافتراضية السورية – دبلوم TIC"
+    },
+    "languages": {
+      "en": "Arabic (native), English (B1)",
+      "ar": "العربية (لغة أم)، الإنجليزية (B1)"
+    }
+  },
+  "contact": {
+    "email": "hishamalsayyed55@gmail.com",
+    "phone": "+963 936 472 476",
+    "showPhone": true
+  },
+  "cv": {
+    "path": "assets/cv.pdf"
+  },
+  "site": {
+    "title": {
+      "en": "Hisham Al-Sayed Mahmoud | Web Developer & IT Specialist",
+      "ar": "هشام السيد محمود | مطوّر ويب وأخصائي تقنية معلومات"
+    },
+    "description": {
+      "en": "Portfolio of Hisham Al-Sayed Mahmoud, a web developer and IT specialist from Syria building responsive interfaces with React, JavaScript and C#.",
+      "ar": "موقع أعمال هشام السيد محمود، مطوّر ويب وأخصائي تقنية معلومات من سوريا يبني واجهات متجاوبة باستخدام React وJavaScript وC#."
+    },
+    "ogImage": {
+      "url": "assets/profile.webp",
+      "alt": {
+        "en": "Portrait of Hisham Al-Sayed Mahmoud",
+        "ar": "صورة شخصية لهشام السيد محمود"
+      }
+    },
+    "colorPrimary": "",
+    "colorAccent": ""
+  },
+  "socials": [
+    {
+      "id": "social-1",
+      "visible": true,
+      "platform": "github",
+      "label": {
+        "en": "GitHub",
+        "ar": "GitHub"
+      },
+      "url": "https://github.com/Hisham-Alsayyed"
+    },
+    {
+      "id": "social-2",
+      "visible": false,
+      "platform": "linkedin",
+      "label": {
+        "en": "LinkedIn",
+        "ar": "LinkedIn"
+      },
+      "url": "https://www.linkedin.com/"
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-1",
+      "visible": true,
+      "name": {
+        "en": "HTML5",
+        "ar": "HTML5"
+      },
+      "category": {
+        "en": "Languages",
+        "ar": "اللغات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-2",
+      "visible": true,
+      "name": {
+        "en": "CSS3",
+        "ar": "CSS3"
+      },
+      "category": {
+        "en": "Languages",
+        "ar": "اللغات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-3",
+      "visible": true,
+      "name": {
+        "en": "JavaScript (ES6+)",
+        "ar": "JavaScript (ES6+)"
+      },
+      "category": {
+        "en": "Languages",
+        "ar": "اللغات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-4",
+      "visible": true,
+      "name": {
+        "en": "C#",
+        "ar": "C#"
+      },
+      "category": {
+        "en": "Languages",
+        "ar": "اللغات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-5",
+      "visible": true,
+      "name": {
+        "en": "SQL",
+        "ar": "SQL"
+      },
+      "category": {
+        "en": "Languages",
+        "ar": "اللغات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-6",
+      "visible": true,
+      "name": {
+        "en": "React.js",
+        "ar": "React.js"
+      },
+      "category": {
+        "en": "Frontend",
+        "ar": "الواجهات الأمامية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-7",
+      "visible": true,
+      "name": {
+        "en": "Bootstrap",
+        "ar": "Bootstrap"
+      },
+      "category": {
+        "en": "Frontend",
+        "ar": "الواجهات الأمامية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-8",
+      "visible": true,
+      "name": {
+        "en": "Responsive Design",
+        "ar": "التصميم المتجاوب"
+      },
+      "category": {
+        "en": "Frontend",
+        "ar": "الواجهات الأمامية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-9",
+      "visible": true,
+      "name": {
+        "en": "C#",
+        "ar": "C#"
+      },
+      "category": {
+        "en": "Backend",
+        "ar": "الخلفية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-10",
+      "visible": true,
+      "name": {
+        "en": "SQL / Database Management",
+        "ar": "SQL / إدارة قواعد البيانات"
+      },
+      "category": {
+        "en": "Databases",
+        "ar": "قواعد البيانات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-11",
+      "visible": true,
+      "name": {
+        "en": "Git",
+        "ar": "Git"
+      },
+      "category": {
+        "en": "Tools",
+        "ar": "الأدوات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-12",
+      "visible": true,
+      "name": {
+        "en": "GitHub",
+        "ar": "GitHub"
+      },
+      "category": {
+        "en": "Tools",
+        "ar": "الأدوات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-13",
+      "visible": true,
+      "name": {
+        "en": "Linux (basic administration)",
+        "ar": "Linux (إدارة أساسية)"
+      },
+      "category": {
+        "en": "Tools",
+        "ar": "الأدوات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-14",
+      "visible": true,
+      "name": {
+        "en": "AI tools for debugging & research",
+        "ar": "أدوات الذكاء الاصطناعي للتنقيح والبحث"
+      },
+      "category": {
+        "en": "Tools",
+        "ar": "الأدوات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-15",
+      "visible": true,
+      "name": {
+        "en": "Hardware troubleshooting",
+        "ar": "استكشاف أعطال العتاد"
+      },
+      "category": {
+        "en": "IT Support",
+        "ar": "الدعم التقني"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-16",
+      "visible": true,
+      "name": {
+        "en": "Software deployment",
+        "ar": "نشر البرمجيات"
+      },
+      "category": {
+        "en": "IT Support",
+        "ar": "الدعم التقني"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-17",
+      "visible": true,
+      "name": {
+        "en": "MS Office Suite",
+        "ar": "حزمة MS Office"
+      },
+      "category": {
+        "en": "IT Support",
+        "ar": "الدعم التقني"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-18",
+      "visible": true,
+      "name": {
+        "en": "Network fundamentals (CCNA curriculum)",
+        "ar": "أساسيات الشبكات (منهج CCNA)"
+      },
+      "category": {
+        "en": "IT Support",
+        "ar": "الدعم التقني"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-19",
+      "visible": true,
+      "name": {
+        "en": "TypeScript",
+        "ar": "TypeScript"
+      },
+      "category": {
+        "en": "Languages",
+        "ar": "اللغات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-20",
+      "visible": true,
+      "name": {
+        "en": "React Native / Expo",
+        "ar": "React Native / Expo"
+      },
+      "category": {
+        "en": "Frontend",
+        "ar": "الواجهات الأمامية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-21",
+      "visible": true,
+      "name": {
+        "en": "Next.js",
+        "ar": "Next.js"
+      },
+      "category": {
+        "en": "Frontend",
+        "ar": "الواجهات الأمامية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-22",
+      "visible": true,
+      "name": {
+        "en": "Tailwind CSS",
+        "ar": "Tailwind CSS"
+      },
+      "category": {
+        "en": "Frontend",
+        "ar": "الواجهات الأمامية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-23",
+      "visible": true,
+      "name": {
+        "en": "Fastify (Node.js)",
+        "ar": "Fastify (Node.js)"
+      },
+      "category": {
+        "en": "Backend",
+        "ar": "الخلفية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-24",
+      "visible": true,
+      "name": {
+        "en": "Prisma",
+        "ar": "Prisma"
+      },
+      "category": {
+        "en": "Backend",
+        "ar": "الخلفية"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-25",
+      "visible": true,
+      "name": {
+        "en": "MySQL",
+        "ar": "MySQL"
+      },
+      "category": {
+        "en": "Databases",
+        "ar": "قواعد البيانات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-26",
+      "visible": true,
+      "name": {
+        "en": "SQLite",
+        "ar": "SQLite"
+      },
+      "category": {
+        "en": "Databases",
+        "ar": "قواعد البيانات"
+      },
+      "level": ""
+    },
+    {
+      "id": "skill-27",
+      "visible": true,
+      "name": {
+        "en": "Jest / Vitest / Playwright",
+        "ar": "Jest / Vitest / Playwright"
+      },
+      "category": {
+        "en": "Tools",
+        "ar": "الأدوات"
+      },
+      "level": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "visible": true,
+      "title": {
+        "en": "Garage Door Max: Local Service Website",
+        "ar": "Garage Door Max: موقع خدمات محلي"
+      },
+      "category": {
+        "en": "Web / UI-UX",
+        "ar": "ويب / تصميم واجهات"
+      },
+      "description": {
+        "en": "A conversion-focused website concept for a garage door repair and installation company serving Atlanta, Georgia. Built from competitor research into a phone-first layout with a prominent number, a $39 tune-up offer, 24/7 emergency messaging and clear service areas.",
+        "ar": "مفهوم موقع يركز على التحويل إلى اتصال لشركة إصلاح وتركيب أبواب الجراجات في أتلانتا بولاية جورجيا. بُني على أبحاث المنافسين بتخطيط يعطي الأولوية للهاتف مع رقم بارز وعرض صيانة بسعر 39 دولاراً ورسائل طوارئ على مدار الساعة ومناطق خدمة واضحة."
+      },
+      "highlights": [
+        {
+          "en": "Led UI/UX design and content architecture for a business serving 32 cities in the Atlanta metro area.",
+          "ar": "قدت تصميم واجهة المستخدم وهيكلة المحتوى لنشاط يخدم 32 مدينة في منطقة أتلانتا."
+        },
+        {
+          "en": "Researched local and national competitors to define page structure, key messaging and local SEO strategy.",
+          "ar": "أجريت أبحاثاً عن المنافسين محلياً ووطنياً لتحديد هيكل الصفحة والرسائل الأساسية واستراتيجية SEO المحلي."
+        },
+        {
+          "en": "Designed four homepage layout concepts with wireframes, then refined one for emergency and same-day services.",
+          "ar": "صممت أربعة تصورات للصفحة الرئيسية مع مخططات هيكلية ثم طورت أحدها لخدمات الطوارئ والخدمة في اليوم نفسه."
+        },
+        {
+          "en": "Planned 12 dedicated city landing pages and a 60-keyword list mapped to them.",
+          "ar": "خططت 12 صفحة مخصصة للمدن وقائمة من 60 كلمة مفتاحية موزعة عليها."
+        },
+        {
+          "en": "Wrote detailed Google Stitch design prompts and two requirement documents (market analysis, content specification) for the development team.",
+          "ar": "كتبت برومبتات تصميم مفصلة لأداة Google Stitch ووثيقتي متطلبات (تحليل السوق ومواصفات المحتوى) للفريق البرمجي."
+        }
+      ],
+      "tech": [
+        "UI/UX",
+        "Wireframes",
+        "Google Stitch",
+        "Local SEO"
+      ],
+      "cover": {
+        "url": "assets/projects/garage-door-max.webp",
+        "alt": {
+          "en": "Homepage of the Garage Door Max website with emergency call buttons and a same-day repair headline",
+          "ar": "الصفحة الرئيسية لموقع Garage Door Max مع أزرار اتصال الطوارئ وعنوان إصلاح في اليوم نفسه"
+        },
+        "w": 1349,
+        "h": 612
+      },
+      "gallery": [],
+      "live": "https://garagedoormax.net",
+      "github": "",
+      "year": "2026"
+    },
+    {
+      "id": "project-2",
+      "visible": true,
+      "title": {
+        "en": "Superior TECH: Repair Shop Website & Admin Platform",
+        "ar": "Superior TECH: موقع ولوحة إدارة لمتجر صيانة"
+      },
+      "category": {
+        "en": "Web / Full-Stack",
+        "ar": "ويب / Full-Stack"
+      },
+      "description": {
+        "en": "A production-oriented full-stack platform for a device-repair shop in Georgia, USA: public site with services, service areas, blog and shop, optimised for local search, plus a role-based admin dashboard to manage content, images, bookings, reviews and settings without touching code.",
+        "ar": "منصة متكاملة جاهزة للإنتاج لمتجر صيانة أجهزة في جورجيا: موقع عام للخدمات والمناطق والمدونة والمتجر محسَّن للبحث المحلي، ولوحة إدارة بصلاحيات تتيح إدارة المحتوى والصور والحجوزات والتقييمات والإعدادات دون تعديل الكود."
+      },
+      "highlights": [
+        {
+          "en": "Next.js, Fastify, Prisma and MySQL in a TypeScript monorepo.",
+          "ar": "Next.js وFastify وPrisma وMySQL ضمن مستودع TypeScript واحد."
+        },
+        {
+          "en": "Bookings and contact forms with bot protection; admin and staff roles with an activity log.",
+          "ar": "حجوزات ونماذج تواصل بحماية من الروبوتات؛ صلاحيات للمدير والموظفين مع سجل نشاط."
+        },
+        {
+          "en": "SEO tooling: sitemap, structured data, editable page SEO and redirects, plus a content guard that warns about unverified claims.",
+          "ar": "أدوات SEO: خريطة الموقع وبيانات منظمة وتحرير SEO للصفحات وإعادة التوجيه، مع حارس محتوى يحذر من المزاعم غير الموثقة."
+        },
+        {
+          "en": "950+ automated unit and end-to-end tests, a security-headers and CSP audit, and Lighthouse performance tuning.",
+          "ar": "أكثر من 950 اختباراً آلياً (وحدة وشاملة)، وتدقيق ترويسات الأمان وCSP، وتحسين الأداء عبر Lighthouse."
+        }
+      ],
+      "tech": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Fastify",
+        "Prisma",
+        "MySQL",
+        "Tailwind CSS",
+        "Vitest",
+        "Playwright"
+      ],
+      "cover": {
+        "url": "assets/projects/superior-tech.webp",
+        "alt": {
+          "en": "Superior TECH homepage: same-day phone repair with call and book-a-repair buttons",
+          "ar": "الصفحة الرئيسية لموقع Superior TECH: إصلاح الهواتف في اليوم نفسه مع زري الاتصال والحجز"
+        },
+        "w": 1355,
+        "h": 607
+      },
+      "gallery": [],
+      "live": "https://superiortechg.com",
+      "github": "",
+      "year": ""
+    },
+    {
+      "id": "project-3",
+      "visible": true,
+      "title": {
+        "en": "Dukkani: Offline Inventory & Sales App",
+        "ar": "دكّاني: مخزون ومبيعات بدون إنترنت"
+      },
+      "category": {
+        "en": "Mobile App",
+        "ar": "تطبيق موبايل"
+      },
+      "description": {
+        "en": "An offline-first Arabic (RTL) Android app for small shop owners to manage inventory, record sales and track revenue and profit, with PDF invoices, Excel reports and daily cash closing. Designed for the Syrian market, where connectivity and power are unreliable.",
+        "ar": "تطبيق أندرويد عربي (RTL) يعمل بالكامل دون إنترنت لإدارة مخزون المحل وتسجيل المبيعات وحساب الإيراد والربح، مع فواتير PDF وتقارير Excel وإغلاق يومي للصندوق. صُمّم لأصحاب المحلات الصغيرة في سوريا حيث الاتصال والكهرباء غير مستقرين."
+      },
+      "highlights": [
+        {
+          "en": "Multi-item invoicing with discounts, PDF export with logo watermark, and invoice cancellation through reversible stock movements.",
+          "ar": "فواتير متعددة المنتجات مع خصم وتصدير PDF بعلامة مائية، وإلغاء الفاتورة عبر حركات مخزون عكسية."
+        },
+        {
+          "en": "Consistent data model: stock derived from an append-only movement log, integer money values, soft deletes and cost snapshots for accurate historical profit.",
+          "ar": "نموذج بيانات متسق: الكمية مشتقة من سجل حركات، وأسعار بأعداد صحيحة، وحذف ناعم، ولقطة للتكلفة لحساب ربح تاريخي دقيق."
+        },
+        {
+          "en": "Daily, weekly and monthly sales and profit reports, a \"what to buy\" inventory statement and a daily cash closing screen.",
+          "ar": "تقارير مبيعات وأرباح يومية وأسبوعية وشهرية، وكشف مخزون بقائمة «المطلوب شراؤه»، وشاشة إغلاق يومي للصندوق."
+        },
+        {
+          "en": "JSON/Excel catalog import and export with merge preview; validated backup and restore with automatic safety copies.",
+          "ar": "استيراد وتصدير المنتجات (JSON/Excel) مع معاينة دمج؛ نسخ احتياطي واستعادة مع تحقق ونسخ أمان تلقائية."
+        },
+        {
+          "en": "Signed APK (about 19 MB, Android 7+) covered by 230+ automated tests.",
+          "ar": "ملف APK موقّع (نحو 19 ميغابايت، أندرويد 7+) مدعوم بأكثر من 230 اختباراً آلياً."
+        }
+      ],
+      "tech": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "SQLite",
+        "expo-router",
+        "Jest",
+        "EAS Build"
+      ],
+      "cover": {
+        "url": "assets/projects/dukkani.webp",
+        "alt": {
+          "en": "Dukkani app icon: a shop awning, calculator and rising bar chart",
+          "ar": "أيقونة تطبيق دكّاني: مظلة محل وآلة حاسبة ومخطط أعمدة صاعد"
+        },
+        "w": 1280,
+        "h": 800
+      },
+      "gallery": [],
+      "live": "https://drive.google.com/file/d/1HfH1q-mdLRNbsb_0xvGAhzkeC5IeKeYa/view?usp=sharing",
+      "github": "",
+      "year": ""
+    },
+    {
+      "id": "project-4",
+      "visible": true,
+      "title": {
+        "en": "Lira Converter",
+        "ar": "محول الليرة"
+      },
+      "category": {
+        "en": "Mobile App",
+        "ar": "تطبيق موبايل"
+      },
+      "description": {
+        "en": "An app that converts the old Syrian currency to the new one by removing two zeros, with a calculator that handles old and new notes together and shows every result in both currencies. Built to help people convert mixed amounts quickly and without mistakes when the new Syrian currency first appeared.",
+        "ar": "تطبيق يحوّل العملة السورية القديمة إلى الجديدة بإزالة صفرين، مع حاسبة تحسب العملات الجديدة والقديمة معاً وتُظهر النتائج بالعملتين. هدفه مساعدة الناس على تحويل المبالغ المختلطة بسرعة ودون أخطاء، وقد بدأت فكرته مع ظهور العملة السورية الجديدة."
+      },
+      "highlights": [],
+      "tech": [
+        "React Native",
+        "Expo"
+      ],
+      "cover": {
+        "url": "assets/projects/lira-converter.webp",
+        "alt": {
+          "en": "Lira Converter app icon: a half-gold, half-silver 1 SYP coin",
+          "ar": "أيقونة تطبيق محول الليرة: عملة 1 ليرة نصفها ذهبي ونصفها فضي"
+        },
+        "w": 1280,
+        "h": 800
+      },
+      "gallery": [],
+      "live": "https://drive.google.com/file/d/1M3uHL7PNFDfwLEyZ2C9aq_iVTlSj4_vM/view?usp=drive_link",
+      "github": "",
+      "year": ""
+    }
+  ],
+  "certificates": [],
+  "education": [
+    {
+      "id": "edu-1",
+      "visible": true,
+      "degree": {
+        "en": "Bachelor of Information Technology (BAIT)",
+        "ar": "بكالوريوس تقنية المعلومات (BAIT)"
+      },
+      "school": {
+        "en": "Syrian Virtual University (SVU), Syria",
+        "ar": "الجامعة الافتراضية السورية (SVU)، سوريا"
+      },
+      "dates": "Currently enrolled",
+      "details": {
+        "en": "Focus on Information Systems & Data Networks. 3rd year student.",
+        "ar": "اختصاص نظم المعلومات وشبكات البيانات. طالب في السنة الثالثة."
+      }
+    },
+    {
+      "id": "edu-2",
+      "visible": true,
+      "degree": {
+        "en": "Diploma in Computer Technical Institute (TIC)",
+        "ar": "دبلوم المعهد التقاني للحاسوب (TIC)"
+      },
+      "school": {
+        "en": "Syrian Virtual University (SVU), Syria",
+        "ar": "الجامعة الافتراضية السورية (SVU)، سوريا"
+      },
+      "dates": "",
+      "details": {
+        "en": "Major: Software and Network Systems. Coursework: Programming (C#), Database Management (SQL), Network Fundamentals (CCNA curriculum).",
+        "ar": "الاختصاص: النظم البرمجية والشبكية. المقررات: البرمجة (C#)، إدارة قواعد البيانات (SQL)، أساسيات الشبكات (منهج CCNA)."
+      }
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "visible": true,
+      "role": {
+        "en": "Trainee",
+        "ar": "متدرّب"
+      },
+      "org": {
+        "en": "Bytes4Future Program, Bytes4Future Initiative",
+        "ar": "برنامج Bytes4Future، مبادرة Bytes4Future"
+      },
+      "year": "Mar 2026 – Mid-Jun 2026",
+      "text": {
+        "en": "Solved programming challenges using algorithms and JavaScript, applying efficient data structures.\nDeveloped soft skills (teamwork, communication, time management) through structured workshops.\nImproved technical and professional English in dedicated sessions.",
+        "ar": "حلّ تحديات برمجية باستخدام الخوارزميات وJavaScript وتطبيق هياكل البيانات بكفاءة.\nتطوير المهارات الشخصية (العمل الجماعي والتواصل وإدارة الوقت) عبر ورش منظمة.\nتحسين الإنجليزية التقنية والمهنية في جلسات مخصصة."
+      }
+    },
+    {
+      "id": "exp-2",
+      "visible": true,
+      "role": {
+        "en": "Freelance Web Developer",
+        "ar": "مطوّر ويب مستقل"
+      },
+      "org": {
+        "en": "Remote / Self-employed",
+        "ar": "عن بُعد / عمل حر"
+      },
+      "year": "2024 – Present",
+      "text": {
+        "en": "Developed dynamic, responsive user interfaces with React.js, HTML and CSS.\nUsed AI-assisted tools to speed up coding and bug fixing.",
+        "ar": "طوّرت واجهات مستخدم ديناميكية ومتجاوبة باستخدام React.js وHTML وCSS.\nاستخدمت أدوات مدعومة بالذكاء الاصطناعي لتسريع البرمجة وإصلاح الأخطاء."
+      }
+    },
+    {
+      "id": "exp-3",
+      "visible": true,
+      "role": {
+        "en": "Student Technical Guide (Peer Support)",
+        "ar": "مرشد تقني للطلاب (دعم الأقران)"
+      },
+      "org": {
+        "en": "Syrian Virtual University (SVU)",
+        "ar": "الجامعة الافتراضية السورية (SVU)"
+      },
+      "year": "2022 – Present",
+      "text": {
+        "en": "Volunteered to help new students navigate the Learning Management System (Moodle).\nResolved login issues and technical problems on online exam platforms.\nActed as a liaison between students and the technical helpdesk.",
+        "ar": "تطوّعت لمساعدة الطلاب الجدد في استخدام نظام إدارة التعلم (Moodle).\nحللت مشكلات تسجيل الدخول والمشكلات التقنية في منصات الامتحانات.\nعملت كحلقة وصل بين الطلاب ومكتب الدعم الفني."
+      }
+    }
+  ]
+}

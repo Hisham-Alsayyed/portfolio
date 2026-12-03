@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hisham Al-Sayed Mahmoud | Web Developer &amp; IT Specialist</title>
+  <meta name="description" content="Portfolio of Hisham Al-Sayed Mahmoud, a web developer and IT specialist building responsive interfaces with React, JavaScript and C#.">
+  <meta name="theme-color" content="#f4ebe0">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+  <meta property="og:title" content="Hisham Al-Sayed Mahmoud | Web Developer &amp; IT Specialist">
+  <meta property="og:description" content="Portfolio of Hisham Al-Sayed Mahmoud, a web developer and IT specialist.">
+  <meta property="og:image" content="assets/profile.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" id="gfonts" media="print" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap"></noscript>
+  <script src="js/lang-boot.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="no-js">
+<script>document.body.classList.remove('no-js');</script>
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="header">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top" aria-label="Home">
+      <span class="logo__mark" aria-hidden="true">H</span><span class="logo__text" data-c="profile.name"></span>
+    </a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+      <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+      <li><a href="#education" data-i18n="nav.education">Education</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button type="button" class="lang-btn" id="langSwitch" aria-label="Switch language"><span id="langSwitchText">عربي</span></button>
+      <button type="button" class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" data-i18n-label="nav.menu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <p class="chip chip--mint reveal" id="heroBadgeWrap"><span class="chip__dot" aria-hidden="true"></span><span data-c="profile.badge"></span></p>
+      <h1 class="hero__title reveal"><span class="hero__hi" data-i18n="hero.hi">Hi, I'm</span> <span class="mark" data-c="profile.name"></span></h1>
+      <p class="hero__role reveal" data-c="profile.title"></p>
+      <p class="hero__lead reveal" data-c="profile.lead"></p>
+      <div class="hero__actions reveal">
+        <a class="btn btn--primary" href="#projects" data-i18n="hero.projects">View Projects</a>
+        <a class="btn btn--secondary" href="#contact" data-i18n="hero.contact">Contact Me</a>
+        <a class="btn btn--ghost" href="assets/cv.pdf" data-cv download data-i18n="hero.cv">Download CV</a>
+      </div>
+      <ul class="social" id="heroSocial" aria-label="Social links"></ul>
+    </div>
+    <figure class="hero__photo reveal" id="heroPhoto">
+      <div class="hero__photo-frame"><span class="img-missing" aria-hidden="true"></span></div>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about" aria-labelledby="aboutTitle">
+  <div class="container about">
+    <header class="section__head reveal">
+      <p class="eyebrow" data-i18n="about.eyebrow">About me</p>
+      <h2 id="aboutTitle" data-i18n="about.title">Who I am</h2>
+    </header>
+    <div class="about__body">
+      <p class="about__text reveal" data-c="profile.summary"></p>
+      <dl class="facts card reveal" id="facts"></dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills" aria-labelledby="skillsTitle">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow" data-i18n="skills.eyebrow">Skills</p>
+      <h2 id="skillsTitle" data-i18n="skills.title">Tools I work with</h2>
+    </header>
+    <div class="skills" id="skillGroups"></div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience" aria-labelledby="expTitle">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow" data-i18n="exp.eyebrow">Experience</p>
+      <h2 id="expTitle" data-i18n="exp.title">Where I've worked and learned</h2>
+    </header>
+    <ol class="timeline" id="expList"></ol>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects" aria-labelledby="projTitle">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow" data-i18n="projects.eyebrow">Projects</p>
+      <h2 id="projTitle" data-i18n="projects.title">Selected work</h2>
+    </header>
+    <div class="filters reveal" id="projectFilters" role="group" aria-label="Filter projects" hidden></div>
+    <div class="projects" id="projectGrid"></div>
+    <p class="empty reveal" id="projectEmpty" hidden></p>
+  </div>
+</section>
+
+<!-- ============ EDUCATION & CERTIFICATES ============ -->
+<section class="section" id="education" aria-labelledby="eduTitle">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow" data-i18n="edu.eyebrow">Education &amp; certificates</p>
+      <h2 id="eduTitle" data-i18n="edu.title">Learning that backs the work</h2>
+    </header>
+    <div class="edu">
+      <div class="edu__col" id="eduCol">
+        <h3 class="edu__h" data-i18n="edu.education">Education</h3>
+        <ol class="timeline" id="eduList"></ol>
+      </div>
+      <div class="edu__col" id="certCol">
+        <h3 class="edu__h" data-i18n="edu.certificates">Certificates</h3>
+        <ul class="certs" id="certGrid"></ul>
+        <p class="empty" id="certEmpty" hidden></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact" aria-labelledby="contactTitle">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+      <h2 id="contactTitle" data-i18n="contact.title">Let's work together</h2>
+      <p class="muted" data-i18n="contact.text">Have a project, an opportunity or just a question? Send a message and I will get back to you.</p>
+    </header>
+    <div class="contact">
+      <div class="contact__info card reveal">
+        <ul class="contact__list" id="contactList"></ul>
+        <ul class="social" id="contactSocial" aria-label="Social links"></ul>
+      </div>
+      <form class="form card reveal" id="contactForm" novalidate>
+        <div class="field">
+          <label for="fName" data-i18n="form.name">Name</label>
+          <input id="fName" name="name" type="text" autocomplete="name" maxlength="100" required>
+          <small class="field__err" data-err="name" role="alert"></small>
+        </div>
+        <div class="field">
+          <label for="fEmail" data-i18n="form.email">Email</label>
+          <input id="fEmail" name="email" type="email" autocomplete="email" maxlength="120" required dir="ltr">
+          <small class="field__err" data-err="email" role="alert"></small>
+        </div>
+        <div class="field field--full">
+          <label for="fSubject" data-i18n="form.subject">Subject</label>
+          <input id="fSubject" name="subject" type="text" maxlength="150" required>
+          <small class="field__err" data-err="subject" role="alert"></small>
+        </div>
+        <div class="field field--full">
+          <label for="fMsg" data-i18n="form.message">Message</label>
+          <textarea id="fMsg" name="message" rows="5" maxlength="4000" required></textarea>
+          <small class="field__err" data-err="message" role="alert"></small>
+        </div>
+        <!-- honeypot: hidden from people, bots fill it in -->
+        <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="form__foot field--full">
+          <button class="btn btn--primary" type="submit" id="formBtn"><span data-i18n="form.send">Send message</span></button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>© <span id="year"></span> <span data-c="profile.name"></span>. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    <ul class="social" id="footerSocial" aria-label="Social links"></ul>
+    <a class="btn btn--ghost btn--sm" href="#top" id="toTop"><span aria-hidden="true">↑</span> <span data-i18n="footer.top">Back to top</span></a>
+  </div>
+</footer>
+
+<!-- ============ PROJECT DETAIL ============ -->
+<dialog class="modal" id="projectModal" aria-labelledby="pmTitle">
+  <div class="modal__body" id="pmBody"></div>
+</dialog>
+
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

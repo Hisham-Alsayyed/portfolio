@@ -1,0 +1,80 @@
+/* =========================================================
+   Design tokens — the single place where the look is defined.
+   Source: design/*.design-system.css + values measured on designedtoscale.app.
+   Shared by the public site (css/style.css) and the dashboard (admin/admin.css).
+   ========================================================= */
+:root {
+  /* ---------- colour scales (design system) ---------- */
+  --color-primary-50: #f8fbf4;  --color-primary-100: #f1f6e9; --color-primary-200: #deeacc; --color-primary-300: #cfe3b2;
+  --color-primary-400: #a8ce6f; --color-primary-500: #8bbb44; --color-primary-600: #759d39; --color-primary-700: #5f7f2e;
+  --color-primary-800: #486123; --color-primary-900: #37471f; --color-primary-950: #242e14;
+  --color-secondary-50: #fdf9f1;  --color-secondary-100: #fcf3e4; --color-secondary-200: #fbe5bd; --color-secondary-300: #f8d28c;
+  --color-secondary-400: #f8b944; --color-secondary-500: #f0a10f; --color-secondary-600: #ca880c; --color-secondary-700: #a36e0a;
+  --color-secondary-800: #7d5408; --color-secondary-900: #593f0d; --color-secondary-950: #3a2908;
+  --color-neutral-50: #f8f7f7;  --color-neutral-100: #f1f0ee; --color-neutral-200: #dedcd8; --color-neutral-300: #c8c3bc;
+  --color-neutral-400: #a8a095; --color-neutral-500: #8c8273; --color-neutral-600: #756d61; --color-neutral-700: #5f584f;
+  --color-neutral-800: #49443c; --color-neutral-900: #37342f; --color-neutral-950: #1d1b18;
+  --color-success: #22c55e; --color-warning: #f59e0b; --color-error: #ef4444;
+
+  /* ---------- surfaces & ink (measured on the live reference) ---------- */
+  --bg: #f4ebe0;               /* page */
+  --bg-rgb: 244, 235, 224;
+  --surface: #f9f2e8;          /* panels / cards */
+  --surface-raised: #fbf7f1;   /* secondary buttons, inputs */
+  --text: #1d1b18;
+  --text-muted: #5f584f;       /* neutral-700: AA on --bg */
+  --ink: #1d1b18;              /* hard outlines + offset shadows */
+  --ink-soft: #34302b;
+  --border: #ddd3c5;
+  --border-strong: #b6ac9f;
+  --chip-peach: #f6e6c9; --chip-mint: #dff0de; --chip-lilac: #e7ddf5;
+  --cta-green: #cfe3b2;        /* primary action fill (primary-300) */
+  --on-primary: #1d1b18;
+
+  /* user-themable (admin → Site settings). Defaults mirror the design. */
+  --brand: var(--color-primary-700);      /* links, active states (AA on light) */
+  --accent: var(--color-secondary-500);   /* highlights, marker underline */
+
+  /* aliases used by components and the dashboard */
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-text: var(--text);
+  --color-muted: var(--text-muted); --color-line: var(--border);
+
+  /* ---------- typography ---------- */
+  --font-base: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --font-arabic: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  /* design scale (rem): xs .531 / sm .625 / base .719 / lg .787 / xl .951 / 2xl 1.188 / 3xl 1.875 / 4xl 2.125
+     The reference renders these at a small phone-app size; here they are scaled ×1.3 for a full-width website. */
+  --fs-xs: .78rem; --fs-sm: .85rem; --fs-base: .95rem; --fs-lg: 1.05rem; --fs-xl: 1.25rem;
+  --fs-2xl: clamp(1.5rem, 3vw, 1.75rem); --fs-3xl: clamp(1.75rem, 4vw, 2.4rem); --fs-hero: clamp(2rem, 6.2vw, 3.6rem);
+  --fw-normal: 400; --fw-medium: 500; --fw-semibold: 600; --fw-bold: 700; --fw-extrabold: 800;
+
+  /* ---------- spacing ---------- */
+  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem; --space-6: 1.5rem; --space-8: 2rem; --space-12: 3rem;
+  --section-y: clamp(3.5rem, 9vw, 6.5rem);
+
+  /* ---------- radii (design: sm 3px, md 6px, lg 8px, xl 12px; cards 14px; chips 13px) ---------- */
+  --radius-sm: .1875rem; --radius-md: .375rem; --radius-lg: .5rem; --radius-xl: .75rem; --radius-card: .875rem; --radius-full: 9999px;
+
+  /* ---------- shadows: soft paper + hard "pressed key" offsets ---------- */
+  --shadow-sm: rgba(255,255,255,.65) 0 1px 0 0 inset, rgba(80,60,35,.06) 0 1px 0 0, rgba(80,60,35,.35) 0 10px 22px -16px;
+  --shadow-md: rgba(80,60,35,.08) 0 1px 0 0;
+  --shadow-lg: rgba(255,255,255,.7) 0 1px 0 0 inset, rgba(80,60,35,.08) 0 1px 0 0;
+  --shadow-xl: rgba(255,255,255,.6) 0 1px 0 0 inset, rgb(52,48,43) 0 1.5px 0 0;
+  --shadow-card: rgba(255,255,255,.8) 0 1px 0 0 inset, rgba(80,60,35,.05) 0 1px 0 0, rgba(80,60,35,.45) 0 18px 40px -30px;
+  --shadow-key: rgba(255,255,255,.55) 0 1px 0 0 inset, var(--ink) 1.5px 2.5px 0 0;
+  --shadow-key-hover: rgba(255,255,255,.55) 0 1px 0 0 inset, var(--ink) 2.5px 4px 0 0;
+
+  /* ---------- gradients (design) ---------- */
+  --gradient-card: linear-gradient(rgba(255,255,255,.35), rgba(255,255,255,0) 220px);
+  --gradient-mark: linear-gradient(rgba(0,0,0,0) 56%, rgba(178,212,145,.8) 56%);   /* marker underline */
+  --gradient-soft: linear-gradient(rgb(189,219,158), rgb(178,212,145));
+  --grid-lines: linear-gradient(90deg, rgba(80,60,35,.08) 1px, transparent 1px), linear-gradient(rgba(80,60,35,.08) 1px, transparent 1px);
+
+  /* ---------- motion ---------- */
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --t-fast: .18s var(--ease); --t-base: .4s var(--ease); --t-slow: .8s var(--ease);
+
+  --container: 70rem;
+  --nav-h: 3.5rem;
+}
+html[lang="ar"] { --font-base: var(--font-arabic); }
