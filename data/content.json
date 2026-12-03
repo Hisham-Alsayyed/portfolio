@@ -6,26 +6,26 @@
       "ar": "هشام السيد محمود"
     },
     "title": {
-      "en": "IT Specialist | Web Developer | Technical Support",
-      "ar": "أخصائي تقنية معلومات | مطوّر ويب | دعم تقني"
+      "en": "full stack developer  | Web Developer | Technical Support",
+      "ar": "full stack developer | مطوّر ويب | دعم تقني"
     },
     "lead": {
-      "en": "I build responsive web interfaces with React and JavaScript, and keep systems and users running smoothly.",
-      "ar": "أبني واجهات ويب متجاوبة باستخدام React وJavaScript، وأحافظ على سير الأنظمة والمستخدمين بسلاسة."
+      "en": "I build responsive web interfaces with Next.js and JavaScript, and keep systems and users running smoothly.",
+      "ar": "أبني واجهات ويب متجاوبة باستخدام  Next.js وJavaScript، وأحافظ على سير الأنظمة والمستخدمين بسلاسة."
     },
     "badge": {
       "en": "Open to opportunities",
       "ar": "متاح لفرص العمل"
     },
     "summary": {
-      "en": "Dedicated and technically skilled Information Technology student and diploma holder with a strong background in software development, system administration, and network support. Proficient in full-stack web technologies (React, C#) and adept at leveraging Artificial Intelligence tools for code optimization and problem-solving. Eager to leverage academic knowledge and practical experience to contribute to a dynamic IT team.",
-      "ar": "طالب تقنية معلومات وحاصل على دبلوم، يتمتع بخلفية قوية في تطوير البرمجيات وإدارة الأنظمة ودعم الشبكات. يجيد تقنيات الويب المتكاملة (React وC#) ويحسن توظيف أدوات الذكاء الاصطناعي لتحسين الشيفرة وحل المشكلات. يتطلع إلى توظيف معرفته الأكاديمية وخبرته العملية للمساهمة في فريق تقني نشط."
+      "en": "Dedicated and technically skilled Information Technology student and diploma holder with a strong background in software development, system administration, and network support. Proficient in full-stack web technologies (React, Next.js , C#) and adept at leveraging Artificial Intelligence tools for code optimization and problem-solving. Eager to leverage academic knowledge and practical experience to contribute to a dynamic IT team.",
+      "ar": "طالب تقانة معلومات وحاصل على دبلوم اختصاص برمجيات ، يتمتع بخلفية قوية في تطوير البرمجيات وإدارة الأنظمة ودعم الشبكات. يجيد تقنيات الويب المتكاملة ( Next.js , React وC#) ويحسن توظيف أدوات الذكاء الاصطناعي لتحسين الاداء وحل المشكلات. يتطلع إلى توظيف معرفتي الأكاديمية وخبرتي العملية للمساهمة في فريق تقني نشط."
     },
     "photo": {
       "url": "assets/profile.webp",
       "alt": {
         "en": "Portrait of Hisham Al-Sayed Mahmoud",
-        "ar": "صورة شخصية لهشام السيد محمود"
+        "ar": "صورة شخصية ل هشام السيد محمود"
       },
       "w": 833,
       "h": 995
@@ -33,16 +33,16 @@
   },
   "facts": {
     "location": {
-      "en": "Douma, Rural Damascus, Syria",
-      "ar": "دوما، ريف دمشق، سوريا"
+      "en": "Damascus / Rural Damascus, Syria",
+      "ar": "سوريا , دمشق , ريف دمشق"
     },
     "experience": {
       "en": "Freelance web developer since 2024",
       "ar": "مطوّر ويب مستقل منذ 2024"
     },
     "education": {
-      "en": "B.Sc. IT student (3rd year), SVU – TIC diploma",
-      "ar": "طالب بكالوريوس تقنية المعلومات (السنة الثالثة) في الجامعة الافتراضية السورية – دبلوم TIC"
+      "en": "BAIT IT student (3rd year), SVU – TIC diploma",
+      "ar": "طالب بكالوريوس تقانة المعلومات (BAIT) (السنة الثالثة) في الجامعة الافتراضية السورية – دبلوم TIC"
     },
     "languages": {
       "en": "Arabic (native), English (B1)",
@@ -61,7 +61,7 @@
   "site": {
     "title": {
       "en": "Hisham Al-Sayed Mahmoud | Web Developer & IT Specialist",
-      "ar": "هشام السيد محمود | مطوّر ويب وأخصائي تقنية معلومات"
+      "ar": "هشام السيد محمود | full stack developer"
     },
     "description": {
       "en": "Portfolio of Hisham Al-Sayed Mahmoud, a web developer and IT specialist from Syria building responsive interfaces with React, JavaScript and C#.",
@@ -90,13 +90,23 @@
     },
     {
       "id": "social-2",
-      "visible": false,
+      "visible": true,
       "platform": "linkedin",
       "label": {
         "en": "LinkedIn",
         "ar": "LinkedIn"
       },
       "url": "https://www.linkedin.com/"
+    },
+    {
+      "id": "ittmayp1r",
+      "visible": true,
+      "platform": "instagram",
+      "label": {
+        "en": "hisham_alsayyed",
+        "ar": "hisham_alsayyed"
+      },
+      "url": "https://www.instagram.com/hisham_alsayyed?evlk=MWdnb3lpbWIwd3dhNw=="
     }
   ],
   "skills": [
@@ -440,7 +450,7 @@
     },
     {
       "id": "skill-27",
-      "visible": true,
+      "visible": false,
       "name": {
         "en": "Jest / Vitest / Playwright",
         "ar": "Jest / Vitest / Playwright"
@@ -448,6 +458,45 @@
       "category": {
         "en": "Tools",
         "ar": "الأدوات"
+      },
+      "level": ""
+    },
+    {
+      "id": "i4m9ataep",
+      "visible": true,
+      "name": {
+        "en": "Next.js",
+        "ar": "Next.js"
+      },
+      "category": {
+        "en": "frontend",
+        "ar": "الواجهات الامامية"
+      },
+      "level": ""
+    },
+    {
+      "id": "ix1b6p2yr",
+      "visible": true,
+      "name": {
+        "en": "express",
+        "ar": "express"
+      },
+      "category": {
+        "en": "backend",
+        "ar": "الخلفية"
+      },
+      "level": ""
+    },
+    {
+      "id": "iyw2gzuh7",
+      "visible": true,
+      "name": {
+        "en": "SEO & local SEO",
+        "ar": "تحسين محركات البحث SEO"
+      },
+      "category": {
+        "en": "Tools",
+        "ar": "ادوات"
       },
       "level": ""
     }
@@ -663,7 +712,29 @@
       "year": ""
     }
   ],
-  "certificates": [],
+  "certificates": [
+    {
+      "id": "ikzdqutiw",
+      "visible": true,
+      "title": {
+        "en": "Associate Degree in Software Engineering",
+        "ar": "معهد تقاني للحاسوب اختصاص برمجيات"
+      },
+      "issuer": {
+        "en": "Syrian Virtual University ( SVU )",
+        "ar": "الجامعة الافتراضية السورية ( SVU )"
+      },
+      "year": "2025",
+      "url": "",
+      "file": {
+        "url": "",
+        "alt": {
+          "en": "",
+          "ar": ""
+        }
+      }
+    }
+  ],
   "education": [
     {
       "id": "edu-1",
