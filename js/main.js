@@ -328,7 +328,7 @@
           const w = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ access_key: key, name: data.name, email: data.email, subject: `[Portfolio] ${data.subject}`, message: data.message, from_name: 'Portfolio contact form', botcheck: '' }) });
           const wd = await w.json().catch(() => ({}));
-          if (!w.ok || wd.success === false) throw new Error('send');
+          if (!w.ok || wd.success === false) throw new Error('send: ' + (wd.message || w.status));
           toServer().catch(() => {});
         } else {
           const r = await toServer();
@@ -338,7 +338,13 @@
         }
         form.reset(); status.textContent = t('form.ok'); status.classList.add('is-ok');
       } catch (err) {
-        if (err.message !== 'validation') { status.textContent = t('form.error'); status.classList.add('is-err'); }
+        if (err.message !== 'validation') {
+          console.warn('Contact form failed:', err.message);
+          status.textContent = t('form.error') + ' ';
+          const to = (content.contact || {}).email, v = Object.fromEntries(new FormData(form));
+          if (to) status.append(link(`mailto:${to}?subject=${encodeURIComponent(v.subject || '')}&body=${encodeURIComponent(v.message || '')}`, null, to, false));
+          status.classList.add('is-err');
+        }
       } finally { btn.disabled = false; btn.classList.remove('is-loading'); btn.firstElementChild.textContent = t('form.send'); }
     });
   }

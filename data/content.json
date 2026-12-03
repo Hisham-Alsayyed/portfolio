@@ -33,8 +33,8 @@
   },
   "facts": {
     "location": {
-      "en": "Damascus / Rural Damascus, Syria",
-      "ar": "سوريا , دمشق , ريف دمشق"
+      "en": "Damascus",
+      "ar": "دمشق"
     },
     "experience": {
       "en": "Freelance web developer since 2024",
@@ -46,7 +46,7 @@
     },
     "languages": {
       "en": "Arabic (native), English (B1)",
-      "ar": "العربية (لغة أم)، الإنجليزية (B1)"
+      "ar": "الإنجليزية (B1)"
     }
   },
   "contact": {
@@ -737,23 +737,6 @@
   ],
   "education": [
     {
-      "id": "edu-1",
-      "visible": true,
-      "degree": {
-        "en": "Bachelor of Information Technology (BAIT)",
-        "ar": "بكالوريوس تقنية المعلومات (BAIT)"
-      },
-      "school": {
-        "en": "Syrian Virtual University (SVU), Syria",
-        "ar": "الجامعة الافتراضية السورية (SVU)، سوريا"
-      },
-      "dates": "Currently enrolled",
-      "details": {
-        "en": "Focus on Information Systems & Data Networks. 3rd year student.",
-        "ar": "اختصاص نظم المعلومات وشبكات البيانات. طالب في السنة الثالثة."
-      }
-    },
-    {
       "id": "edu-2",
       "visible": true,
       "degree": {
@@ -768,6 +751,23 @@
       "details": {
         "en": "Major: Software and Network Systems. Coursework: Programming (C#), Database Management (SQL), Network Fundamentals (CCNA curriculum).",
         "ar": "الاختصاص: النظم البرمجية والشبكية. المقررات: البرمجة (C#)، إدارة قواعد البيانات (SQL)، أساسيات الشبكات (منهج CCNA)."
+      }
+    },
+    {
+      "id": "edu-1",
+      "visible": true,
+      "degree": {
+        "en": "Bachelor of Information Technology (BAIT)",
+        "ar": "بكالوريوس تقنية المعلومات (BAIT)"
+      },
+      "school": {
+        "en": "Syrian Virtual University (SVU), Syria",
+        "ar": "الجامعة الافتراضية السورية (SVU)، سوريا"
+      },
+      "dates": "Currently enrolled",
+      "details": {
+        "en": "Focus on Information Systems & Data Networks. 3rd year student.",
+        "ar": "اختصاص نظم المعلومات وشبكات البيانات. طالب في السنة الثالثة."
       }
     }
   ],
