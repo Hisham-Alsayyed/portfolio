@@ -462,19 +462,6 @@
       "level": ""
     },
     {
-      "id": "i4m9ataep",
-      "visible": true,
-      "name": {
-        "en": "Next.js",
-        "ar": "Next.js"
-      },
-      "category": {
-        "en": "Frontend",
-        "ar": "الواجهات الأمامية"
-      },
-      "level": ""
-    },
-    {
       "id": "ix1b6p2yr",
       "visible": true,
       "name": {
@@ -488,7 +475,20 @@
       "level": ""
     },
     {
-      "id": "iyw2gzuh7",
+      "id": "ifmnjaofy",
+      "visible": true,
+      "name": {
+        "en": "Next.js",
+        "ar": "Next.js"
+      },
+      "category": {
+        "en": "Frontend",
+        "ar": "الواجهات الأمامية"
+      },
+      "level": ""
+    },
+    {
+      "id": "ifamd4tg2",
       "visible": true,
       "name": {
         "en": "SEO & local SEO",
