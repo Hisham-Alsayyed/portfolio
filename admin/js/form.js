@@ -3,6 +3,7 @@ import { t, lbl } from './i18n.js';
 import { h, $$ } from './ui.js';
 import { pickMedia, uploadFile } from './media.js';
 import { toast } from './ui.js';
+import { S } from './state.js';
 
 let seq = 0;
 const nid = () => `f${++seq}`;
@@ -43,6 +44,28 @@ export function buildForm(fields, obj, { onChange }) {
       return h('div', { class: 'field' }, h('label', { for: c.id }, t(`field.${l}`)), c, errSpan(`${f.key}.${l}`));
     };
     return h('fieldset', { class: 'fs' }, h('legend', null, lbl(f.label), f.required ? h('span', { class: 'req', 'aria-hidden': 'true' }, ' *') : null), h('div', { class: 'bi' }, col('en'), col('ar')));
+  };
+
+  /* ----- bilingual value chosen from the categories already used in the list (or a new one) ----- */
+  const choiceField = (f) => {
+    const v = obj[f.key] || (obj[f.key] = { en: '', ar: '' });
+    const [sec, key] = f.choiceFrom.split('.');
+    const norm = (c) => String((c && (c.en || c.ar)) || '').trim().toLowerCase();
+    const opts = [], seen = new Set();
+    for (const it of (S.draft && S.draft[sec]) || []) { const c = it[key]; const k = norm(c); if (k && !seen.has(k)) { seen.add(k); opts.push({ en: c.en || '', ar: c.ar || '' }); } }
+    const id = nid(), NEW = '__new__';
+    const sel = h('select', { id }), box = h('div');
+    const idx = opts.findIndex((o) => norm(o) === norm(v));
+    sel.append(...opts.map((o, i) => h('option', { value: String(i) }, `${o.en}${o.ar ? ' / ' + o.ar : ''}`)), h('option', { value: NEW }, `+ ${lbl({ en: 'New category…', ar: 'فئة جديدة…' })}`));
+    const showNew = () => { box.replaceChildren(biField({ ...f, label: { en: 'New category name', ar: 'اسم الفئة الجديدة' } }, false)); };
+    sel.value = idx >= 0 ? String(idx) : NEW;
+    if (idx < 0) { if (norm(v)) showNew(); else { v.en = opts[0] ? opts[0].en : ''; v.ar = opts[0] ? opts[0].ar : ''; if (opts[0]) sel.value = '0'; else showNew(); } }
+    sel.addEventListener('change', () => {
+      if (sel.value === NEW) { v.en = ''; v.ar = ''; showNew(); box.querySelector('input').focus(); }
+      else { v.en = opts[Number(sel.value)].en; v.ar = opts[Number(sel.value)].ar; box.replaceChildren(); }
+      change();
+    });
+    return h('div', { class: 'field' }, h('label', { for: id }, lbl(f.label), f.required ? h('span', { class: 'req', 'aria-hidden': 'true' }, ' *') : null), sel, box, errSpan(`${f.key}.en`), errSpan(`${f.key}.ar`));
   };
 
   const simple = (f, type) => {
@@ -163,7 +186,7 @@ export function buildForm(fields, obj, { onChange }) {
 
   for (const f of fields) {
     root.append(({
-      bi: () => biField(f, false), bitext: () => biField(f, true), text: () => simple(f, 'text'), url: () => simple(f, 'url'), color: () => colorField(f), email: () => simple(f, 'email'),
+      bi: () => (f.choiceFrom ? choiceField(f) : biField(f, false)), bitext: () => biField(f, true), text: () => simple(f, 'text'), url: () => simple(f, 'url'), color: () => colorField(f), email: () => simple(f, 'email'),
       bool: () => boolField(f), tags: () => tagsField(f), bilist: () => bilistField(f), image: () => imageField(f), gallery: () => galleryField(f), path: () => pathField(f)
     }[f.type])());
   }

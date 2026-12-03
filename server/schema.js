@@ -73,7 +73,7 @@ const section = {
     label: { en: 'Skills', ar: 'المهارات' }, itemLabel: { en: 'skill', ar: 'مهارة' },
     fields: [
       f('name', 'bi', 'Name', 'الاسم', { required: true, max: 80 }),
-      f('category', 'bi', 'Category (e.g. Frontend, Backend, Databases, Tools)', 'الفئة (مثل الواجهات، الخلفية، قواعد البيانات، الأدوات)', { required: true, max: 40 }),
+      f('category', 'bi', 'Category (pick an existing one or create a new one)', 'الفئة (اختر من الفئات الموجودة أو أنشئ جديدة)', { required: true, max: 40, choiceFrom: 'skills.category' }),
       f('level', 'text', 'Level (optional, e.g. Advanced)', 'المستوى (اختياري)', { max: 30 })
     ]
   },

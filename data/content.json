@@ -469,8 +469,8 @@
         "ar": "Next.js"
       },
       "category": {
-        "en": "frontend",
-        "ar": "الواجهات الامامية"
+        "en": "Frontend",
+        "ar": "الواجهات الأمامية"
       },
       "level": ""
     },
@@ -482,7 +482,7 @@
         "ar": "express"
       },
       "category": {
-        "en": "backend",
+        "en": "Backend",
         "ar": "الخلفية"
       },
       "level": ""
@@ -496,7 +496,7 @@
       },
       "category": {
         "en": "Tools",
-        "ar": "ادوات"
+        "ar": "الأدوات"
       },
       "level": ""
     }
