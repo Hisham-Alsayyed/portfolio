@@ -291,6 +291,10 @@
     menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
     document.addEventListener('click', (e) => { if (menu.classList.contains('is-open') && !e.target.closest('#navLinks') && !e.target.closest('#navToggle')) setOpen(false); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('is-open')) { setOpen(false); toggle.focus(); } });
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    const setTheme = (th, save) => { document.documentElement.setAttribute('data-theme', th); if (themeMeta) themeMeta.content = th === 'dark' ? '#151412' : '#f4ebe0'; if (save) { try { localStorage.setItem('theme', th); } catch (e) { /* ignore */ } } };
+    setTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+    $('#themeSwitch').addEventListener('click', () => setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true));
     $('#langSwitch').addEventListener('click', () => I18N.setLang(I18N.lang === 'en' ? 'ar' : 'en'));
   }
 

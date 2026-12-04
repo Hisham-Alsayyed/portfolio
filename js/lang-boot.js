@@ -6,3 +6,11 @@
   document.documentElement.lang = l;
   document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
 })();
+
+/* Theme: saved choice, otherwise light. Also set before first paint. */
+(function () {
+  var th = null;
+  try { th = localStorage.getItem('theme'); } catch (e) { /* storage unavailable */ }
+  if (th !== 'dark' && th !== 'light') th = 'light';
+  document.documentElement.setAttribute('data-theme', th);
+})();

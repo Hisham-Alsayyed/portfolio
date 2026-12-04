@@ -330,3 +330,25 @@ html[lang="ar"] .contact__label { letter-spacing: 0; text-transform: none; }
 .wa-btn:active { transform: translateY(1px); box-shadow: none; }
 .wa-btn svg { width: 1.45rem; height: 1.45rem; }
 .edu:has(#certCol[hidden]) { grid-template-columns: 1fr; }
+
+/* ===== dark mode refinements ===== */
+.theme-btn { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: var(--radius-lg); border: 1px solid var(--ink-soft); background: var(--surface-raised); color: var(--text); box-shadow: var(--shadow-xl); font-size: 1.05rem; line-height: 1; transition: transform var(--t-fast); }
+.theme-btn:hover { transform: translateY(-2px); }
+.theme-btn .i-sun { display: none; }
+html[data-theme="dark"] .theme-btn .i-sun { display: inline; }
+html[data-theme="dark"] .theme-btn .i-moon { display: none; }
+html[data-theme="dark"] .btn, html[data-theme="dark"] .social a, html[data-theme="dark"] .wa-btn, html[data-theme="dark"] .logo__mark,
+html[data-theme="dark"] .chip { border-color: #6b655c; }
+html[data-theme="dark"] .btn--cv, html[data-theme="dark"] .btn--code, html[data-theme="dark"] .btn--details, html[data-theme="dark"] .btn--top,
+html[data-theme="dark"] .btn:not([class*="btn--"]) { color: var(--text); }
+html[data-theme="dark"] .btn--cv:hover, html[data-theme="dark"] .btn--code:hover, html[data-theme="dark"] .btn--details:hover, html[data-theme="dark"] .btn--top:hover { background: #34302a; }
+html[data-theme="dark"] .chip { color: var(--text); }
+html[data-theme="dark"] .nav__links a:hover { background: rgba(255,255,255,.08); }
+html[data-theme="dark"] .nav__links a.is-active { color: var(--ink); }
+html[data-theme="dark"] .social a[data-platform="github"] { --bc: #3b4148; }
+html[data-theme="dark"] .social a[data-platform="x"], html[data-theme="dark"] .social a[data-platform="twitter"] { --bc: #2b2b2b; }
+html[data-theme="dark"] .hero { background: var(--gradient-card), radial-gradient(60% 50% at 85% 20%, rgba(117,157,57,.22), transparent 70%); }
+html[data-theme="dark"] .timeline__org, html[data-theme="dark"] .project__cat, html[data-theme="dark"] .hero__role { color: var(--color-primary-400); }
+html[data-theme="dark"] input, html[data-theme="dark"] textarea { color: var(--text); background: var(--surface-raised); }
+html[data-theme="dark"] .nav__toggle span { background: var(--text); }
+html[data-theme="dark"] .hero__photo-frame { border-color: #6b655c; }
