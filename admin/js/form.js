@@ -69,7 +69,12 @@ export function buildForm(fields, obj, { onChange }) {
   };
 
   const simple = (f, type) => {
-    const c = control({ type, value: obj[f.key], path: f.key, max: f.max, onInput: (x) => { obj[f.key] = x; } });
+    const c = f.options ? h('select', { id: nid(), 'data-path': f.key }, ...f.options.map((o) => h('option', { value: o.value }, lbl(o.label)))) : control({ type, value: obj[f.key], path: f.key, max: f.max, onInput: (x) => { obj[f.key] = x; } });
+    if (f.options) {
+      if (!f.options.some((o) => o.value === (obj[f.key] || ''))) c.append(h('option', { value: obj[f.key] }, obj[f.key]));
+      c.value = obj[f.key] || '';
+      c.addEventListener('change', () => { obj[f.key] = c.value; change(); });
+    }
     if (type === 'url' || type === 'email') c.dir = 'ltr';
     return h('div', { class: 'field' }, h('label', { for: c.id }, lbl(f.label), f.required ? h('span', { class: 'req', 'aria-hidden': 'true' }, ' *') : null), c, errSpan(f.key));
   };

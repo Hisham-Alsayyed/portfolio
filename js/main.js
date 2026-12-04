@@ -51,12 +51,20 @@
     phone: 'M6.600 10.800a15 15 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.2c1.100.4 2.300.6 3.600.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.6 3.600a1 1 0 0 1-.3 1z',
     website: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.900 9h-3a15.700 15.700 0 0 0-1.300-5.300A8 8 0 0 1 18.900 11zM12 4c.8 1 1.600 3 1.900 7h-3.800c.3-4 1.100-6 1.900-7zM4.100 13h3a15.700 15.700 0 0 0 1.300 5.300A8 8 0 0 1 4.100 13zm3-2h-3a8 8 0 0 1 4.300-5.300A15.700 15.700 0 0 0 7.100 11zm4.900 9c-.8-1-1.600-3-1.900-7h3.800c-.3 4-1.100 6-1.900 7zm2.600-1.700a15.700 15.700 0 0 0 1.300-5.300h3a8 8 0 0 1-4.300 5.300z'
   };
-  const GLYPH = { x: 'X', facebook: 'f', instagram: 'ig', youtube: 'yt', telegram: 'tg', whatsapp: 'wa' };
+  const GLYPH = { x: 'X', facebook: 'f', youtube: 'yt', telegram: 'tg' };
   function socialIcon(platform) {
     const a = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     a.setAttribute('viewBox', '0 0 24 24'); a.setAttribute('aria-hidden', 'true');
     const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-    p.setAttribute('d', PATHS[platform] || PATHS.website); a.append(p);
+    if (platform === 'instagram') {
+      p.setAttribute('d', 'M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z');
+      p.setAttribute('fill', 'none'); p.setAttribute('stroke', 'currentColor'); p.setAttribute('stroke-width', '2');
+      const dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      dot.setAttribute('cx', '17.5'); dot.setAttribute('cy', '6.5'); dot.setAttribute('r', '1.2');
+      a.append(p, dot);
+    } else {
+      p.setAttribute('d', platform === 'whatsapp' ? $('#navWa path').getAttribute('d') : PATHS[platform] || PATHS.website); a.append(p);
+    }
     return a;
   }
   function socialItem(s) {
@@ -166,7 +174,12 @@
     const li = el('li', 'timeline__item reveal'), card = el('article', 'card timeline__card');
     const dot = el('span', 'timeline__dot'); dot.setAttribute('aria-hidden', 'true');
     li.append(dot, card);
-    if (date) card.append(ltr(el('span', 'chip chip--lilac timeline__date'), date));
+    if (date) {
+      const ar = I18N.lang === 'ar';
+      const label = ar ? date.replace(/Currently enrolled/gi, 'طالب').replace(/Graduate/gi, 'خريج').replace(/Present/gi, 'الآن').replace(/\s*[–—]\s*/g, ' إلى ') : date;
+      const badge = el('span', 'chip chip--lilac timeline__date', label);
+      badge.dir = ar ? 'rtl' : 'ltr'; card.append(badge);
+    }
     card.append(el('h3', null, title));
     if (org) card.append(el('p', 'timeline__org', org));
     if (text) card.append(el('p', null, text));
@@ -195,22 +208,16 @@
       return li;
     }));
     const e = $('#certEmpty'); e.hidden = list.length > 0; e.textContent = t('edu.certEmpty');
+    $('#certCol').hidden = (content.site || {}).showCertificates === false;
     setSection('education', true);
   }
 
   /* ---------- projects ---------- */
   function renderProjects() {
     const all = visible(content.projects), grid = $('#projectGrid'), empty = $('#projectEmpty'), bar = $('#projectFilters');
-    const cats = [...new Set(all.map((p) => L(p.category)).filter(Boolean))];
-    if (activeFilter !== 'all' && !cats.includes(activeFilter)) activeFilter = 'all';
-    bar.hidden = cats.length < 2;
-    bar.replaceChildren(...['all', ...cats].map((c) => {
-      const b = el('button', 'filter', c === 'all' ? t('projects.all') : c); b.type = 'button'; b.setAttribute('aria-pressed', String(c === activeFilter));
-      b.addEventListener('click', () => { activeFilter = c; renderProjects(); revealScan(); });
-      return b;
-    }));
-    const shown = all.filter((p) => activeFilter === 'all' || L(p.category) === activeFilter);
-    grid.replaceChildren(...shown.map(projectCard));
+    bar.hidden = true;
+    bar.replaceChildren();
+    grid.replaceChildren(...all.map(projectCard));
     empty.hidden = all.length > 0;
     if (!all.length) {
       empty.replaceChildren(el('span', null, t('projects.empty')));

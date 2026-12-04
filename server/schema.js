@@ -54,6 +54,7 @@ const section = {
       f('title', 'bi', 'Site title (browser tab / search results)', 'عنوان الموقع (التبويب / نتائج البحث)', { max: 100 }),
       f('description', 'bitext', 'SEO meta description (leave empty to use the About text)', 'وصف محركات البحث (اتركه فارغاً لاستخدام نبذة عني)', { max: 300 }),
       f('ogImage', 'image', 'Social sharing image (Open Graph)', 'صورة المشاركة الاجتماعية (Open Graph)'),
+      f('showCertificates', 'bool', 'Show the Certificates block on the site', 'إظهار قسم الشهادات في الموقع'),
       f('colorPrimary', 'color', 'Primary color (buttons, links)', 'اللون الأساسي (الأزرار والروابط)'),
       f('colorAccent', 'color', 'Accent color (highlights)', 'لون التمييز (التظليل)')
     ]
@@ -110,7 +111,11 @@ const section = {
     fields: [
       f('degree', 'bi', 'Degree', 'الشهادة العلمية', { required: true, max: 200 }),
       f('school', 'bi', 'Institution', 'المؤسسة التعليمية', { required: true, max: 200 }),
-      f('dates', 'text', 'Dates (e.g. 2022 – 2026)', 'الفترة (مثل 2022 – 2026)', { max: 30 }),
+      f('dates', 'text', 'Education status', 'الحالة الدراسية', { max: 30, options: [
+        { value: '', label: { en: 'Select status', ar: 'اختر الحالة' } },
+        { value: 'Currently enrolled', label: { en: 'Student', ar: 'طالب' } },
+        { value: 'Graduate', label: { en: 'Graduate', ar: 'خريج' } }
+      ] }),
       f('details', 'bitext', 'Details (optional)', 'تفاصيل (اختياري)', { max: 600 })
     ]
   },

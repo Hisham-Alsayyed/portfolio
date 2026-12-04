@@ -329,3 +329,4 @@ html[lang="ar"] .contact__label { letter-spacing: 0; text-transform: none; }
 .wa-btn:hover { transform: translateY(-2px) scale(1.05); background: #1da851; }
 .wa-btn:active { transform: translateY(1px); box-shadow: none; }
 .wa-btn svg { width: 1.45rem; height: 1.45rem; }
+.edu:has(#certCol[hidden]) { grid-template-columns: 1fr; }

@@ -7,7 +7,7 @@
     },
     "title": {
       "en": "full stack developer  | Web Developer | Technical Support",
-      "ar": "full stack developer | مطوّر ويب | دعم تقني"
+      "ar": "full stack developer | UI UX| دعم تقني"
     },
     "lead": {
       "en": "I build responsive web interfaces with Next.js and JavaScript, and keep systems and users running smoothly.",
@@ -74,6 +74,7 @@
         "ar": "صورة شخصية لهشام السيد محمود"
       }
     },
+    "showCertificates": false,
     "colorPrimary": "",
     "colorAccent": ""
   },
@@ -107,6 +108,16 @@
         "ar": "hisham_alsayyed"
       },
       "url": "https://www.instagram.com/hisham_alsayyed?evlk=MWdnb3lpbWIwd3dhNw=="
+    },
+    {
+      "id": "i854crx8n",
+      "visible": true,
+      "platform": "whatsapp",
+      "label": {
+        "en": "whatsapp",
+        "ar": "واتساب"
+      },
+      "url": "https://wa.me/963936472476"
     }
   ],
   "skills": [
@@ -715,7 +726,7 @@
   "certificates": [
     {
       "id": "ikzdqutiw",
-      "visible": true,
+      "visible": false,
       "title": {
         "en": "Associate Degree in Software Engineering",
         "ar": "معهد تقاني للحاسوب اختصاص برمجيات"
@@ -747,7 +758,7 @@
         "en": "Syrian Virtual University (SVU), Syria",
         "ar": "الجامعة الافتراضية السورية (SVU)، سوريا"
       },
-      "dates": "",
+      "dates": "Graduate",
       "details": {
         "en": "Major: Software and Network Systems. Coursework: Programming (C#), Database Management (SQL), Network Fundamentals (CCNA curriculum).",
         "ar": "الاختصاص: النظم البرمجية والشبكية. المقررات: البرمجة (C#)، إدارة قواعد البيانات (SQL)، أساسيات الشبكات (منهج CCNA)."
