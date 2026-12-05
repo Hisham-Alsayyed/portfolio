@@ -18,8 +18,8 @@
       "ar": "متاح لفرص العمل"
     },
     "summary": {
-      "en": "Dedicated and technically skilled Information Technology student and diploma holder with a strong background in software development, system administration, and network support. Proficient in full-stack web technologies (React, Next.js , C#) and adept at leveraging Artificial Intelligence tools for code optimization and problem-solving. Eager to leverage academic knowledge and practical experience to contribute to a dynamic IT team.",
-      "ar": "طالب تقانة معلومات وحاصل على دبلوم اختصاص برمجيات ، يتمتع بخلفية قوية في تطوير البرمجيات وإدارة الأنظمة ودعم الشبكات. يجيد تقنيات الويب المتكاملة ( Next.js , React وC#) ويحسن توظيف أدوات الذكاء الاصطناعي لتحسين الاداء وحل المشكلات. يتطلع إلى توظيف معرفتي الأكاديمية وخبرتي العملية للمساهمة في فريق تقني نشط."
+      "en": "Graduate of the Computer Technical Institute (Software and Network Systems) and freelance web developer since 2024. I am currently studying Information Technology at the Syrian Virtual University, with a strong background in software development, system administration and network support. I work across the full web stack (React, Next.js, C#) and use AI tools to optimize code and solve problems efficiently. I am eager to apply my academic knowledge and hands-on experience to contribute to a dynamic IT team.",
+      "ar": "خريج المعهد التقني للحاسوب (اختصاص البرمجيات ونظم الشبكات)، وأعمل مطوّر ويب مستقلاً (فري لانسر) منذ عام 2024. أدرس حالياً تقانة المعلومات في الجامعة الافتراضية السورية، ولديّ خلفية قوية في تطوير البرمجيات وإدارة الأنظمة ودعم الشبكات. أتقن تقنيات الويب المتكاملة (React وNext.js وC#)، وأوظّف أدوات الذكاء الاصطناعي في تحسين الشيفرة وحل المشكلات بكفاءة. أتطلع إلى توظيف معرفتي الأكاديمية وخبرتي العملية للمساهمة في فريق تقني ديناميكي."
     },
     "photo": {
       "url": "assets/profile.webp",
@@ -234,7 +234,7 @@
       },
       "category": {
         "en": "Backend",
-        "ar": "الخلفية"
+        "ar": "الواجهات الخلفية"
       },
       "level": ""
     },
@@ -416,7 +416,7 @@
       },
       "category": {
         "en": "Backend",
-        "ar": "الخلفية"
+        "ar": "الواجهات الخلفية"
       },
       "level": ""
     },
@@ -429,7 +429,7 @@
       },
       "category": {
         "en": "Backend",
-        "ar": "الخلفية"
+        "ar": "الواجهات الخلفية"
       },
       "level": ""
     },
@@ -481,7 +481,7 @@
       },
       "category": {
         "en": "Backend",
-        "ar": "الخلفية"
+        "ar": "الواجهات الخلفية"
       },
       "level": ""
     },
@@ -832,7 +832,7 @@
         "en": "Volunteered to help new students navigate the Learning Management System (Moodle).\nResolved login issues and technical problems on online exam platforms.\nActed as a liaison between students and the technical helpdesk.",
         "ar": "تطوّعت لمساعدة الطلاب الجدد في استخدام نظام إدارة التعلم (Moodle).\nحللت مشكلات تسجيل الدخول والمشكلات التقنية في منصات الامتحانات.\nعملت كحلقة وصل بين الطلاب ومكتب الدعم الفني."
       },
-      "year": "2022 – Present"
+      "year": "2022 – 2024"
     }
   ]
 }
