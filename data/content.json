@@ -461,7 +461,7 @@
     },
     {
       "id": "skill-27",
-      "visible": false,
+      "visible": true,
       "name": {
         "en": "Jest / Vitest / Playwright",
         "ar": "Jest / Vitest / Playwright"
